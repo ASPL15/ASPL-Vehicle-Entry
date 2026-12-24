@@ -1,0 +1,13 @@
+ASPL Vehicle Entry - frontend (ready to deploy, no build step)
+
+The frontend only shows the screen. Saving needs the backend (aspl-backend.zip) to be running.
+
+1. Open config.js and replace the three YOUR-... values.
+2. Create a GitHub repository and upload every file in this folder to its root,
+   including the vendor folder and the hidden .nojekyll file.
+3. Repository Settings > Pages > Source: "Deploy from a branch" > branch main, folder / (root) > Save.
+4. The app opens at https://<your-org>.github.io/<repository>/
+   That exact address (with the trailing slash) must be added as a "Single-page application"
+   redirect URI on the sign-in app registration in Microsoft Entra.
+5. On the backend set ALLOWED_ORIGINS to https://<your-org>.github.io
+6. On each guard's phone open the link, sign in, and choose "Add to Home screen".
