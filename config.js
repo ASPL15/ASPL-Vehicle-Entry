@@ -10,9 +10,9 @@
 // TIME_ZONE       : used for the date folders and the "Received (local)" column.
 // REQUIRED_SLOTS  : items that must be added before saving. Choose from: front, back, top, left, right, challan, video.
 window.APP_CONFIG = {
-  CLIENT_ID: 'YOUR-APP-CLIENT-ID',
-  TENANT_ID: 'YOUR-TENANT-ID',
-  SHAREPOINT_HOST: 'yourcompany.sharepoint.com',
+  CLIENT_ID: 'f57c0b68-4be0-4046-bc2c-058767b329fa',
+  TENANT_ID: 'b5481221-ba05-4350-b6cb-619c8d17704b',
+  SHAREPOINT_HOST: 'aagamstainless.sharepoint.com',
   SITE_PATH: '/sites/GateEntry',
   LIBRARY: '',
   ROOT_FOLDER: 'Gate Entry',
